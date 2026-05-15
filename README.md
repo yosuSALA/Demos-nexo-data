@@ -2,26 +2,30 @@
 
 Catálogo de demos técnicas y productos automatizados de Nexo Data Consulting para el mercado de Guayaquil, Ecuador (2026).
 
-> **📅 Última actualización:** 13 de Abril de 2026
+> **📅 Última actualización:** 15 de Mayo de 2026 — Auditoría completa Hermes AI
 >
 > **Nota:** Todos los avances y la consolidación técnica del catálogo realizados este día fueron iniciados y liderados por **Josue** con el apoyo de **Antigravity**.
 
 ## 🌐 Demos en Vivo (Acceso Tailscale)
-
 > Conéctate a la red Tailscale de Nexo Data para acceder a las apps en tiempo real.
 > IP del servidor: `100.108.226.8`
+>
+> **📅 Estado:** 15 de Mayo de 2026 — Auditoría Hermes AI
 
-| # | Demo | Enlace |
-|---|------|--------|
-| 4 | Bot de conciliación bancaria | [http://100.108.226.8:8504](http://100.108.226.8:8504) |
-| 8 | Monitor de vencimiento de contratos | [http://100.108.226.8:8508](http://100.108.226.8:8508) |
-| 9 | Portal de asistencia de empleados (RRHH) | [http://100.108.226.8:3000](http://100.108.226.8:3000) |
-| 10 | Cotizador inteligente con IA | [http://100.108.226.8:8505](http://100.108.226.8:8505) |
-| 12 | Dashboard de cartera vencida | [http://100.108.226.8:8502](http://100.108.226.8:8502) |
-| 13 | Scraper de precios de competencia | [http://100.108.226.8:8503](http://100.108.226.8:8503) |
-| 14 | App de evaluación de desempeño 360° | [http://100.108.226.8:3001](http://100.108.226.8:3001) |
-| 18 | Asistente Legal Laboral (Ecuador) | [Proximamente] |
-| 15 | Chatbot de consultas internas con IA | [http://100.108.226.8:8506](http://100.108.226.8:8506) |
+| # | Demo | Enlace | Estado |
+|---|------|--------|--------|
+| 2 | Dashboard Ejecutivo Financiero | [http://100.108.226.8:8510](http://100.108.226.8:8510) | ✅ Online |
+| 4 | Bot de conciliación bancaria | [http://100.108.226.8:8504](http://100.108.226.8:8504) | ✅ Online |
+| 5 | Dashboard de ventas en tiempo real | [http://100.108.226.8:8511](http://100.108.226.8:8511) | ✅ Online |
+| 7 | Envío masivo de reportes (RRHH) | [http://100.108.226.8:8513](http://100.108.226.8:8513) | 🟡 Backend OK |
+| 8 | Monitor de vencimiento de contratos | [http://100.108.226.8:8508](http://100.108.226.8:8508) | ✅ Online |
+| 9 | Portal de asistencia de empleados (RRHH) | [http://100.108.226.8:3002](http://100.108.226.8:3002) | ✅ Online |
+| 10 | Cotizador inteligente con IA | [http://100.108.226.8:8505](http://100.108.226.8:8505) | ✅ Online |
+| 12 | Dashboard de cartera vencida | [http://100.108.226.8:8502](http://100.108.226.8:8502) | ✅ Online |
+| 13 | Scraper de precios de competencia | [http://100.108.226.8:8503](http://100.108.226.8:8503) | ✅ Online |
+| 14 | App de evaluación de desempeño 360° | [http://100.108.226.8:3001](http://100.108.226.8:3001) | 🔴 Código demo9 |
+| 15 | Chatbot de consultas internas con IA | [http://100.108.226.8:8506](http://100.108.226.8:8506) | ✅ Online |
+| 18 | Asistente Legal Laboral (Ecuador) | [http://100.108.226.8:8512](http://100.108.226.8:8512) | ✅ Online |
 
 ---
 
