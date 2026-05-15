@@ -53,34 +53,22 @@ class DataProcessor:
                     self.df_ret[col].str.replace(",", ".", regex=False), errors="coerce"
                 )
 
-    def cruzar(self) -> pd.DataFrame:
-        """Merge por CLAVE_ACCESO o DOC_SUSTENTO. Marca discrepancias.
-
-        Retorna DataFrame con cols: __SIN_RETENCION, __DIFF_MONTO (flags bool).
-        """
-        if self.df_fact is None or self.df_ret is None:
-            raise RuntimeError("llama cargar() primero")
-
-        key_fact = "CLAVE_ACCESO"
-        key_ret = "DOC_SUSTENTO" if "DOC_SUSTENTO" in self.df_ret.columns else "CLAVE_ACCESO"
-
-        merged = self.df_fact.merge(
-            self.df_ret.add_prefix("RET_"),
-            left_on=key_fact,
-            right_on=f"RET_{key_ret}",
-            how="left",
-            indicator=True,
-        )
-        merged["__SIN_RETENCION"] = merged["_merge"] == "left_only"
-
-        # diff monto: base retención vs valor sin impuestos factura (tolerancia 0.01)
-        if {"VALOR_SIN_IMPUESTOS", "RET_BASE_IMPONIBLE"}.issubset(merged.columns):
-            diff = (merged["VALOR_SIN_IMPUESTOS"].fillna(0) -
-                    merged["RET_BASE_IMPONIBLE"].fillna(0)).abs()
-            merged["__DIFF_MONTO"] = (diff > 0.01) & (~merged["__SIN_RETENCION"])
-        else:
-            merged["__DIFF_MONTO"] = False
-
-        merged.drop(columns=["_merge"], inplace=True)
-        log.info(f"cruce: total={len(merged)} sin_ret={merged['__SIN_RETENCION'].sum()} diff={merged['__DIFF_MONTO'].sum()}")
-        return merged
+    def analizar_ventas(self, df_ventas: pd.DataFrame) -> dict:
+        """Genera KPIs rápidos de ventas para el dashboard ejecutivo."""
+        df = df_ventas.copy()
+        df.columns = [c.strip().upper().replace(" ", "_") for c in df.columns]
+        
+        # Convertir montos
+        col_total = "IMPORTE_TOTAL" if "IMPORTE_TOTAL" in df.columns else "TOTAL"
+        if col_total in df.columns:
+            df[col_total] = pd.to_numeric(
+                df[col_total].astype(str).str.replace(",", ".", regex=False), errors="coerce"
+            ).fillna(0)
+            
+        resumen = {
+            "total_ventas": df[col_total].sum(),
+            "num_facturas": len(df),
+            "ticket_promedio": df[col_total].mean() if len(df) > 0 else 0,
+            "max_venta": df[col_total].max() if len(df) > 0 else 0
+        }
+        return resumen

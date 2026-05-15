@@ -20,6 +20,7 @@ Catálogo de demos técnicas y productos automatizados de Nexo Data Consulting p
 | 12 | Dashboard de cartera vencida | [http://100.108.226.8:8502](http://100.108.226.8:8502) |
 | 13 | Scraper de precios de competencia | [http://100.108.226.8:8503](http://100.108.226.8:8503) |
 | 14 | App de evaluación de desempeño 360° | [http://100.108.226.8:3001](http://100.108.226.8:3001) |
+| 18 | Asistente Legal Laboral (Ecuador) | [Proximamente] |
 | 15 | Chatbot de consultas internas con IA | [http://100.108.226.8:8506](http://100.108.226.8:8506) |
 
 ---
@@ -28,11 +29,11 @@ Catálogo de demos técnicas y productos automatizados de Nexo Data Consulting p
 
 | # | Demo / Producto | Estado | Responsable |
 |---|-----------------|--------|-------------|
-| 1 | Bot descarga y cruce SRI | 🟡 En Desarrollo | [CHACHA] / Josue |
-| 2 | Dashboard financiero ejecutivo | 🔴 Pendiente | Mathew / Josue |
-| 3 | Reporte PDF automático mensual | 🟡 Pulido Final | Josue |
+| 1 | Bot descarga y cruce SRI + Analytics | ✅ Mejorado | [CHACHA] / Josue |
+| 2 | Dashboard financiero ejecutivo | ✅ Hecho | Mathew / Josue |
+| 3 | Reporte PDF automático mensual | 📁 Archivado | Josue |
 | 4 | Bot de conciliación bancaria | ✅ Hecho | [CHAHCA] / Josue |
-| 5 | Dashboard de ventas en tiempo real | 🟡 Falta UI | Mathew / [CHACHA] |
+| 5 | Dashboard de ventas en tiempo real | ✅ Hecho | Mathew / [CHACHA] |
 | 6 | Generador automático de ATS (SRI) | ✅ Hecho | Josue |
 | 7 | Bot envío masivo de reportes por email | ✅ Hecho | [Amigo BG] (Danilo) / Josue |
 | 8 | Monitor de vencimiento de contratos | ✅ Hecho | Mathew / Josue |
@@ -43,20 +44,15 @@ Catálogo de demos técnicas y productos automatizados de Nexo Data Consulting p
 | 13 | Scraper de precios de competencia | ✅ Hecho | [cHACHA] / Josue |
 | 14 | App de evaluación de desempeño 360° | 🟡 En Desarrollo | Andrés |
 | 15 | Chatbot de consultas internas con IA | ✅ Hecho | Josue |
-| 16 | Predicción de ventas y demanda (ML) | 🔴 Pendiente | Nexo Team |
+| 18 | Asistente Legal Laboral (Ecuador) | ✅ Hecho | Josue |
 
 ## 📁 Estructura del Repositorio
 
-- `demo4/`: Bot de conciliación bancaria.
-- `demo6/`: Generador Automático de ATS y Anexos SRI.
-- `demo7/`: Bot de envío masivo de estados de cuenta/reportes por email.
-- `demo8/`: Sistema de monitoreo de contratos y alertas.
-- `demo9/`: Portal web de asistencia RRHH con geolocalización.
-- `demo10/`: Generador de cotizaciones inteligentes con IA.
-- `Demo11/`: Integración con SUPERCIAS y Dashboard sectorial.
-- `demo12/`: Análisis visual de morosidad y cartera vencida.
-- `demo13/`: Scraper automatizado de precios competitivos.
-- `demo15/`: Asistente de consultas internas (RAG) con IA.
+- `demo1/`: Bot SRI + Analítica de Ventas.
+- `demo2/`: Dashboard Ejecutivo Financiero.
+- `demo18/`: Asistente Legal Laboral (Liquidaciones).
+- `demo3_archived/`: (Obsoleto) Generador de PDFs.
+
 
 ## 📋 Asignación de Tareas y Pendientes (Roadmap 2026)
 

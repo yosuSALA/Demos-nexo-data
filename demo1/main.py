@@ -56,6 +56,16 @@ def main() -> int:
         proc.cargar()
         df = proc.cruzar()
 
+        # Análisis de Ventas (usando facturas descargadas como proxy de ventas recibidas o emitidas)
+        stats = proc.analizar_ventas(proc.df_fact)
+        
+        log.info(f"{'═'*40}")
+        log.info(f" RESUMEN DE VENTAS DEL PERIODO {args.mes}/{args.anio}")
+        log.info(f" - Ventas Totales:  ${stats['total_ventas']:,.2f}")
+        log.info(f" - Núm. Facturas:   {stats['num_facturas']}")
+        log.info(f" - Ticket Promedio: ${stats['ticket_promedio']:,.2f}")
+        log.info(f"{'═'*40}")
+
         out = config.OUTPUT_DIR / f"cruce_SRI_{args.anio}_{args.mes:02d}.xlsx"
         ExcelExporter(out).exportar(df)
 
