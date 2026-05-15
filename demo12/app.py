@@ -14,14 +14,56 @@ import subprocess
 import sys
 import os
 
-# ─────────────────────────────────────────────
-# CONFIGURACION DE PAGINA
-# ─────────────────────────────────────────────
+# ── Configuracion de pagina ───────────────────────────────────
 st.set_page_config(
     page_title="Aging Report — Cartera Vencida",
     page_icon=":bar_chart:",
     layout="wide",
 )
+
+# ── Estilos globales Premium ──────────────────────────────────
+st.markdown("""
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Outfit:wght@300;600&display=swap');
+
+    /* Fondo principal dark premium */
+    .stApp {
+        background: radial-gradient(circle at top right, #1e293b, #0f172a);
+        color: #f8fafc;
+        font-family: 'Outfit', sans-serif;
+    }
+
+    /* Sidebar minimalista */
+    [data-testid="stSidebar"] {
+        background-color: rgba(15, 23, 42, 0.95);
+        border-right: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    /* Glassmorphism Cards */
+    div[data-testid="stMetricValue"] {
+        color: #38bdf8 !important;
+        font-family: 'Inter', sans-serif;
+    }
+    
+    .stMetric {
+        background: rgba(255, 255, 255, 0.03);
+        padding: 15px;
+        border-radius: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+    }
+
+    /* Títulos y Headers */
+    h1, h2, h3 {
+        color: #f1f5f9;
+        font-weight: 600 !important;
+        letter-spacing: -0.02em;
+    }
+
+    /* Divider suave */
+    hr { border-color: rgba(255, 255, 255, 0.1) !important; }
+</style>
+""", unsafe_allow_html=True)
 
 # Directorio del proyecto (para ejecutar scripts y leer CSVs)
 DIR_PROYECTO = Path(__file__).resolve().parent

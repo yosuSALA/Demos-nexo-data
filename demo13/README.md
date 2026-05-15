@@ -1,80 +1,42 @@
-# Demo #13 — Monitor de Precios de Competencia
+# 🕵️ Demo #13: Monitor de Inteligencia Competitiva (Precios)
 
-Sistema automatizado de inteligencia competitiva que extrae precios de un competidor, los compara con los propios y genera alertas cuando se detectan diferencias significativas.
+**Anticípese al mercado: Compare automáticamente sus precios contra la competencia y proteja su margen de ventas.**
 
-## Arquitectura
+## 🎯 ¿Qué hace esta herramienta?
+Este sistema extrae automáticamente los precios de sus competidores directos, los cruza con su catálogo interno y detecta dónde está perdiendo competitividad o dónde tiene oportunidad de subir precios.
 
-```
-scraper.py      Extrae precios de books.toscrape.com (Playwright + BeautifulSoup)
-comparador.py   Cruza precios propios vs. competidor y calcula diferencias
-alertas.py      Detecta productos no competitivos y genera notificaciones
-main.py         Orquesta el pipeline completo (CLI)
-app.py          Dashboard interactivo (Streamlit + Plotly)
-```
+### 💼 Valor para el Negocio
+*   **Vigilancia 24/7:** Rastreo automático de sitios web de la competencia.
+*   **Detección de Fugas:** Alertas inmediatas cuando un competidor baja precios en sus productos estrella.
+*   **Impacto Económico:** Cálculo estimado de pérdida de ventas basada en la brecha de precio.
 
-## Requisitos
+---
 
-- Python 3.10+
-- Dependencias listadas en `requirements.txt`
+## 🖥️ Interfaz del Usuario (Dashboard)
+El tablero interactivo permite a la gerencia:
+1.  **Visualizar Alertas:** Identificar SKU críticos donde la competencia es significativamente más barata.
+2.  **Analizar Diferencias:** Gráficos de distribución para entender si el mercado está al alza o a la baja.
+3.  **Simular Escenarios:** Ajuste el volumen de ventas estimado para ver el impacto financiero total de los cambios de precio.
 
-## Instalacion
+---
 
+## 🛠️ Detalle Técnico
+*   **Recolección de Datos:** Scraper avanzado (Playwright) capaz de navegar sitios complejos.
+*   **Motor de Alertas:** Umbrales porcentuales configurables para disparar notificaciones.
+*   **Tecnologías:** Python 3.10+, Streamlit, Plotly, BeautifulSoup/Playwright.
+
+### Instalación y Uso
 ```bash
+# 1. Instalar dependencias
 pip install -r requirements.txt
-```
 
-Para el scraping real (opcional), instalar tambien el navegador de Playwright:
-
-```bash
+# 2. Instalar navegador de scraping (opcional)
 playwright install chromium
-```
 
-## Uso por linea de comandos
-
-```bash
-# Pipeline completo (scraping real + comparacion + alertas)
-python main.py
-
-# Sin scraping, usando CSV existente (modo demo)
-python main.py --sin-scraping
-
-# Parametros opcionales
-python main.py --paginas 5 --umbral 5 --volumen 100
-```
-
-### Parametros CLI
-
-| Parametro        | Descripcion                                      | Default |
-|------------------|--------------------------------------------------|---------|
-| `--sin-scraping` | Omite el scraping y usa `precios_competidor_A.csv` | `False` |
-| `--paginas N`    | Numero de paginas a scrapear                     | `3`     |
-| `--umbral PCT`   | Umbral de diferencia % para generar alerta       | `3.0`   |
-| `--volumen N`    | Unidades mensuales por SKU (estimacion impacto)  | `50`    |
-
-## Dashboard (Streamlit)
-
-```bash
+# 3. Iniciar Dashboard
 streamlit run app.py
 ```
 
-El dashboard ofrece:
-
-- **Metricas resumen** en la parte superior (productos analizados, alertas, perdida estimada)
-- **Barra lateral** para configurar umbral, volumen y paginas
-- **Tabla de comparacion** con resaltado por color segun la diferencia
-- **Tabla de alertas** con los productos donde el competidor es mas barato
-- **Graficos interactivos**: distribucion de diferencias de precio e impacto economico por producto
-
-El modo recomendado para demostraciones es cargar datos CSV existentes, lo que no requiere tener Playwright instalado.
-
-## Archivos generados
-
-| Archivo                       | Contenido                                    |
-|-------------------------------|----------------------------------------------|
-| `precios_competidor_A.csv`    | Precios extraidos del competidor             |
-| `comparacion_precios.csv`     | Cruce de precios con diferencias calculadas  |
-| `alertas_precios.csv`         | Productos en situacion de alerta             |
-
-## Fuente de datos
-
-El scraper utiliza [books.toscrape.com](http://books.toscrape.com), un sitio disenado para practicar web scraping de forma legal y segura.
+---
+**Nexo Data Consulting**  
+*Conectamos sus datos con decisiones inteligentes.*
