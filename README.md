@@ -33,19 +33,19 @@ Catálogo de demos técnicas y productos automatizados de Nexo Data Consulting p
 
 | # | Demo / Producto | Estado | Responsable |
 |---|-----------------|--------|-------------|
-| 1 | Bot descarga y cruce SRI + Analytics | ✅ Mejorado | [CHACHA] / Josue |
-| 2 | Dashboard financiero ejecutivo | ✅ Hecho | Mathew / Josue |
+| 1 | Bot descarga y cruce SRI + Analytics | ✅ Mejorado | Chacha / Josue |
+| 2 | Dashboard financiero ejecutivo | ✅ Hecho | Matthew / Josue |
 | 3 | Reporte PDF automático mensual | 📁 Archivado | Josue |
-| 4 | Bot de conciliación bancaria | ✅ Hecho | [CHAHCA] / Josue |
-| 5 | Dashboard de ventas en tiempo real | ✅ Hecho | Mathew / [CHACHA] |
+| 4 | Bot de conciliación bancaria | ✅ Hecho | Chacha / Josue |
+| 5 | Dashboard de ventas en tiempo real | ✅ Hecho | Matthew / Chacha |
 | 6 | Generador automático de ATS (SRI) | ✅ Hecho | Josue |
-| 7 | Bot envío masivo de reportes por email | ✅ Hecho | [Amigo BG] (Danilo) / Josue |
-| 8 | Monitor de vencimiento de contratos | ✅ Hecho | Mathew / Josue |
+| 7 | Bot envío masivo de reportes por email | ✅ Hecho | Danilo / Josue |
+| 8 | Monitor de vencimiento de contratos | ✅ Hecho | Matthew / Josue |
 | 9 | Portal de asistencia de empleados (RRHH) | ✅ Hecho | Andrés / Josue |
 | 10 | Cotizador inteligente con IA | ✅ Hecho | Josue |
 | 11 | ETL automático SUPERCIAS + dashboard | ✅ Hecho | Josue / Mathew |
-| 12 | Dashboard de cartera vencida | ✅ Hecho | Mathew / Josue |
-| 13 | Scraper de precios de competencia | ✅ Hecho | [cHACHA] / Josue |
+| 12 | Dashboard de cartera vencida | ✅ Hecho | Matthew / Josue |
+| 13 | Scraper de precios de competencia | ✅ Hecho | Chacha / Josue |
 | 14 | App de evaluación de desempeño 360° | 🟡 En Desarrollo | Andrés |
 | 15 | Chatbot de consultas internas con IA | ✅ Hecho | Josue |
 | 18 | Asistente Legal Laboral (Ecuador) | ✅ Hecho | Josue |
