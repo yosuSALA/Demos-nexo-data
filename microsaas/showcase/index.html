@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nexo Data · Productos Micro-SaaS</title>
+<link rel="icon" href="../brand/nexi-logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#050505;color:#e4e4e7;font-family:Inter,system-ui,sans-serif;line-height:1.6}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse at 70% 10%,rgba(168,85,247,.22),transparent 55%),radial-gradient(ellipse at 10% 90%,rgba(232,121,249,.1),transparent 50%);pointer-events:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px;position:relative}
+header{display:flex;align-items:center;gap:12px;padding:22px 0}
+header b{font-family:'Space Grotesk',system-ui,sans-serif;font-size:22px;color:#fff}header b span{color:#c084fc}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;padding:30px 0 50px}
+.kick{font-family:monospace;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#c084fc;margin-bottom:14px}
+h1{font-family:'Space Grotesk',system-ui,sans-serif;font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.05;color:#fff;letter-spacing:-.03em;margin-bottom:18px}
+h1 em{font-style:normal;background:linear-gradient(135deg,#c084fc,#e879f9);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:#a1a1aa;font-size:18px;font-weight:300;max-width:560px}
+.nexi{display:flex;justify-content:center;filter:drop-shadow(0 20px 50px rgba(147,51,234,.5));animation:f 6s ease-in-out infinite}
+@keyframes f{50%{transform:translateY(-10px)}}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:40px}
+.mode{border-radius:22px;padding:24px;border:1px solid rgba(255,255,255,.1);background:#0a0a0a}
+.mode.p{background:linear-gradient(135deg,rgba(147,51,234,.3),rgba(192,38,211,.12));border-color:rgba(192,132,252,.45)}
+.mode h2{font-family:'Space Grotesk',system-ui,sans-serif;color:#fff;font-size:20px;margin-bottom:8px}.mode li{margin-left:18px;color:#d4d4d8;font-size:14.5px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-bottom:60px}
+.card{background:linear-gradient(180deg,rgba(168,85,247,.08),#0a0a0a 40%);border:1px solid rgba(255,255,255,.08);border-radius:22px;padding:22px;display:flex;flex-direction:column;transition:.3s}
+.card:hover{transform:translateY(-5px);border-color:rgba(192,132,252,.5);box-shadow:0 0 40px rgba(168,85,247,.18)}
+.top{display:flex;justify-content:space-between;margin-bottom:12px}
+.area{font-family:monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#c084fc}
+.st{font-size:11px;font-weight:600;padding:3px 9px;border-radius:99px}.st.ok{color:#22c55e;background:#22c55e18}.st.wip{color:#f59e0b;background:#f59e0b18}
+.card h3{font-family:'Space Grotesk',system-ui,sans-serif;color:#fff;font-size:21px}.tag{color:#e9d5ff;font-size:14px;margin-bottom:8px}
+.card p{font-size:14px;color:#a1a1aa;font-weight:300}
+.foot{margin-top:auto;padding-top:14px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(255,255,255,.06);margin-top:16px}
+code{font-size:12px;color:#71717a}.foot a{color:#e9d5ff;text-decoration:none;font-weight:600;font-size:13px}.muted{color:#71717a;font-size:12px}
+footer{border-top:1px solid rgba(255,255,255,.06);padding:24px 0;color:#71717a;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:900px){.hero,.modes{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.nexi{order:-1}.nexi svg{width:240px;height:auto}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<header><svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 200 200" fill="none" role="img" aria-label="Nexo Data">
+  <defs>
+  <linearGradient id="nbh-hair" x1="100" y1="20" x2="100" y2="210" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#a66af5"/><stop offset=".45" stop-color="#7c3aed"/><stop offset="1" stop-color="#4c1d95"/>
+  </linearGradient>
+  <linearGradient id="nbh-back" x1="100" y1="20" x2="100" y2="230" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#5b21b6"/><stop offset="1" stop-color="#3b0f72"/>
+  </linearGradient>
+  <linearGradient id="nbh-iris" x1="0" y1="-11" x2="0" y2="13" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#2e1065"/><stop offset=".42" stop-color="#7c3aed"/><stop offset=".8" stop-color="#d946ef"/><stop offset="1" stop-color="#f5d0fe"/>
+  </linearGradient>
+  <linearGradient id="nbh-jacket" x1="100" y1="180" x2="100" y2="240" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#3b0764"/><stop offset="1" stop-color="#16052b"/>
+  </linearGradient>
+  <pattern id="nbh-flag" width="8" height="10" patternUnits="userSpaceOnUse">
+    <rect width="8" height="2" y="0" fill="#5bc0eb"/><rect width="8" height="2" y="2" fill="#ffffff"/>
+    <rect width="8" height="2" y="4" fill="#5bc0eb"/><rect width="8" height="2" y="6" fill="#ffffff"/>
+    <rect width="8" height="2" y="8" fill="#5bc0eb"/>
+  </pattern>
+  <clipPath id="nbh-face"><path d="M61 96 C61 72 78 56 100 56 C122 56 139 72 139 96 C139 118 133 134 121 147 C112 156 105 160 100 160 C95 160 88 156 79 147 C67 134 61 118 61 96 Z"/></clipPath>
+  <clipPath id="nbh-eye"><path d="M-11 -2 C-10 -11 9 -13 12 -4 C13 6 8 13 0 13 C-8 13 -12 6 -11 -2 Z"/></clipPath>
+    <radialGradient id="nbh-bg" cx="100" cy="70" r="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c084fc"/><stop offset=".5" stop-color="#9333ea"/><stop offset="1" stop-color="#4a0f7a"/>
+    </radialGradient>
+    <clipPath id="nbh-clip"><circle cx="100" cy="100" r="96"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="96" fill="url(#nbh-bg)"/>
+  <g clip-path="url(#nbh-clip)"><g transform="translate(10 -2) scale(.9)">
+  <!-- back hair -->
+  <path d="M100 22 C56 22 32 52 33 96 C34 134 30 176 20 220 C38 230 56 222 62 206 L138 206 C144 222 162 230 180 220 C170 176 166 134 167 96 C168 52 144 22 100 22 Z" fill="url(#nbh-back)"/>
+  <!-- neck -->
+  <path d="M88 144 L87 180 Q100 188 113 180 L112 144 Z" fill="#ffe9df"/>
+  <path d="M86 148 Q100 172 114 148 L113 164 Q100 178 87 164 Z" fill="#f5c6b4"/>
+  <!-- jacket -->
+  <path d="M26 240 C28 206 52 188 84 180 Q100 193 116 180 C148 188 172 206 174 240 Z" fill="url(#nbh-jacket)"/>
+  <path d="M40 216 Q56 197 80 188" stroke="#7c3aed" stroke-width="2.2" fill="none" opacity=".55" stroke-linecap="round"/>
+  <path d="M160 216 Q144 197 120 188" stroke="#7c3aed" stroke-width="2.2" fill="none" opacity=".55" stroke-linecap="round"/>
+  <path d="M88 178 L100 197 L112 178 Q100 187 88 178 Z" fill="#f3e8ff"/>
+  <path d="M86 175 L69 186 L82 208 L100 197 Z" fill="#6b21a8"/>
+  <path d="M114 175 L131 186 L118 208 L100 197 Z" fill="#6b21a8"/>
+  <path d="M69 186 L82 208 M131 186 L118 208" stroke="#e879f9" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M100 197 L100 240" stroke="#c084fc" stroke-width="1.2" opacity=".6"/>
+  <g transform="translate(138 220)">
+    <path d="M0 -9 L7.8 -4.5 L7.8 4.5 L0 9 L-7.8 4.5 L-7.8 -4.5 Z" fill="none" stroke="#e879f9" stroke-width="1.6"/>
+    <text x="0" y="3.6" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-weight="700" font-size="10" fill="#ffffff">N</text>
+  </g>
+  <!-- face -->
+  <path d="M61 96 C61 72 78 56 100 56 C122 56 139 72 139 96 C139 118 133 134 121 147 C112 156 105 160 100 160 C95 160 88 156 79 147 C67 134 61 118 61 96 Z" fill="#ffe9df"/>
+  <path d="M61 90 C70 104 86 98 100 106 C114 98 130 104 139 90 L139 84 L61 84 Z" fill="#f5c6b4" opacity=".5"/>
+  <path d="M62 104 C63 126 74 144 92 157 C80 146 70 128 66 106 Z" fill="#f5c6b4" opacity=".55"/>
+  <!-- blush -->
+  <ellipse cx="75" cy="131" rx="8.5" ry="3.8" fill="#fb7185" opacity=".26"/>
+  <ellipse cx="125" cy="131" rx="8.5" ry="3.8" fill="#fb7185" opacity=".26"/>
+  <path d="M70.5 128.4 L69 132 M74.5 128.4 L73 132 M78.5 128.4 L77 132 M121.5 128.4 L120 132 M125.5 128.4 L124 132 M129.5 128.4 L128 132" stroke="#f472b6" stroke-width=".8" stroke-linecap="round" opacity=".55"/>
+  <!-- eyes -->
+  
+  <g transform="translate(79 112) scale(-1 1)">
+    <g class="nx-blink">
+      <path d="M-11 -2 C-10 -11 9 -13 12 -4 C13 6 8 13 0 13 C-8 13 -12 6 -11 -2 Z" fill="#ffffff"/>
+      <g clip-path="url(#nbh-eye)">
+        <ellipse cx=".5" cy="1.5" rx="8.6" ry="11" fill="url(#nbh-iris)"/>
+        <ellipse cx=".5" cy="1.5" rx="6.3" ry="8.4" fill="none" stroke="#c4b5fd" stroke-width=".8" opacity=".55"/>
+        <ellipse cx=".5" cy="2.6" rx="3.5" ry="5.2" fill="#22103d"/>
+        <path d="M-13 -15 L14 -15 L14 -3 C7 -7 -6 -7 -13 -2 Z" fill="#22103d" opacity=".32"/>
+        <path d="M-5 9.6 Q.5 12.6 6 8.6" stroke="#fdf4ff" stroke-width="1.1" fill="none" stroke-linecap="round" opacity=".85"/>
+      </g>
+      <ellipse cx="-3.3" cy="-3.4" rx="3" ry="3.9" fill="#ffffff"/>
+      <circle cx="4.6" cy="6.3" r="1.5" fill="#ffffff"/>
+      <path d="M-12.5 0 C-11.5 -12.5 7 -16 13 -6.2 L16.5 -9.8 L14.2 -3.6 C8 -12.6 -9 -11.2 -11 1 Z" fill="#22103d"/>
+      <path d="M-12.4 .2 L-14 2.2" stroke="#22103d" stroke-width="1" stroke-linecap="round"/>
+      <path d="M-6.5 12.7 Q2 14.6 10.3 8.6" stroke="#22103d" stroke-width=".9" fill="none" stroke-linecap="round" opacity=".5"/>
+      <path d="M-9 -14 Q3 -18.6 13 -10.4" stroke="#e3a08a" stroke-width=".9" fill="none" stroke-linecap="round" opacity=".8"/>
+    </g>
+  </g>
+  
+  <g transform="translate(121 112) scale(1 1)">
+    <g class="nx-blink">
+      <path d="M-11 -2 C-10 -11 9 -13 12 -4 C13 6 8 13 0 13 C-8 13 -12 6 -11 -2 Z" fill="#ffffff"/>
+      <g clip-path="url(#nbh-eye)">
+        <ellipse cx=".5" cy="1.5" rx="8.6" ry="11" fill="url(#nbh-iris)"/>
+        <ellipse cx=".5" cy="1.5" rx="6.3" ry="8.4" fill="none" stroke="#c4b5fd" stroke-width=".8" opacity=".55"/>
+        <ellipse cx=".5" cy="2.6" rx="3.5" ry="5.2" fill="#22103d"/>
+        <path d="M-13 -15 L14 -15 L14 -3 C7 -7 -6 -7 -13 -2 Z" fill="#22103d" opacity=".32"/>
+        <path d="M-5 9.6 Q.5 12.6 6 8.6" stroke="#fdf4ff" stroke-width="1.1" fill="none" stroke-linecap="round" opacity=".85"/>
+      </g>
+      <ellipse cx="-3.3" cy="-3.4" rx="3" ry="3.9" fill="#ffffff"/>
+      <circle cx="4.6" cy="6.3" r="1.5" fill="#ffffff"/>
+      <path d="M-12.5 0 C-11.5 -12.5 7 -16 13 -6.2 L16.5 -9.8 L14.2 -3.6 C8 -12.6 -9 -11.2 -11 1 Z" fill="#22103d"/>
+      <path d="M-12.4 .2 L-14 2.2" stroke="#22103d" stroke-width="1" stroke-linecap="round"/>
+      <path d="M-6.5 12.7 Q2 14.6 10.3 8.6" stroke="#22103d" stroke-width=".9" fill="none" stroke-linecap="round" opacity=".5"/>
+      <path d="M-9 -14 Q3 -18.6 13 -10.4" stroke="#e3a08a" stroke-width=".9" fill="none" stroke-linecap="round" opacity=".8"/>
+    </g>
+  </g>
+  <!-- nose + mouth -->
+  <path d="M100.6 126.6 Q99 130.4 101 130.9" stroke="#e3a08a" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+  <path d="M93.5 140 Q100 147.6 106.5 140 Q100 142.3 93.5 140 Z" fill="#c0265e"/>
+  <path d="M97 143.5 Q100 146.1 103 143.5 Q100 144.5 97 143.5 Z" fill="#fb7185"/>
+  <!-- side locks (front) -->
+  <g class="nx-swayL"><path d="M64 84 C54 110 56 146 48 196 C55 190 59 182 61 172 C63 190 59 205 54 216 C65 205 69 187 69 166 C69 136 66 112 72 96 Z" fill="url(#nbh-hair)"/>
+  <path d="M66 100 C62 130 62 160 57 192" stroke="#3b0f72" stroke-width=".9" fill="none" opacity=".45"/></g>
+  <g class="nx-swayR"><g transform="translate(200 0) scale(-1 1)"><path d="M64 84 C54 110 56 146 48 196 C55 190 59 182 61 172 C63 190 59 205 54 216 C65 205 69 187 69 166 C69 136 66 112 72 96 Z" fill="url(#nbh-hair)"/>
+  <path d="M66 100 C62 130 62 160 57 192" stroke="#3b0f72" stroke-width=".9" fill="none" opacity=".45"/></g></g>
+  <!-- bangs -->
+  <g clip-path="url(#nbh-face)"><path d="M56 100 C50 56 74 28 100 28 C126 28 150 56 144 100 C143 93 140 91 138 84 C137 92 134 93 131 99 C130 92 127 89 125 82 C124 90 119 92 116 98 C115 91 112 86 110 79 C109 87 104 95 101 101 C100 94 97 86 95 79 C94 87 89 91 86 97 C85 90 83 89 81 82 C80 90 75 93 72 99 C71 92 68 93 66 86 C65 94 59 94 56 100 Z" transform="translate(1.5 4)" fill="#f5c6b4" opacity=".85"/></g>
+  <path d="M56 100 C50 56 74 28 100 28 C126 28 150 56 144 100 C143 93 140 91 138 84 C137 92 134 93 131 99 C130 92 127 89 125 82 C124 90 119 92 116 98 C115 91 112 86 110 79 C109 87 104 95 101 101 C100 94 97 86 95 79 C94 87 89 91 86 97 C85 90 83 89 81 82 C80 90 75 93 72 99 C71 92 68 93 66 86 C65 94 59 94 56 100 Z" fill="url(#nbh-hair)"/>
+  <path d="M97.6 66 Q95.6 94 98.6 111 Q101.4 94 102.2 66 Z" fill="url(#nbh-hair)"/>
+  <path d="M100 32 Q92 64 86 96 M100 32 Q110 64 116 97 M88 37 Q76 66 72 98 M112 37 Q126 64 131 98 M98 34 Q99 70 101 100" stroke="#3b0f72" stroke-width=".9" fill="none" opacity=".45"/>
+  <path d="M68 57 Q74 48 85 44 M93 40.6 Q100 39 107 40.6 M115 44 Q126 48 132 57" stroke="#e9d5ff" stroke-width="3.4" fill="none" stroke-linecap="round" opacity=".8"/>
+  <circle cx="86" cy="45.6" r="1.2" fill="#ffffff" opacity=".9"/>
+  <!-- brows (over bangs, anime style) -->
+  <path d="M67 93 Q77 88.4 88.5 90.8 M111.5 90.8 Q123 88.4 133 93" stroke="#4c1d95" stroke-width="1.5" fill="none" stroke-linecap="round" opacity=".55"/>
+  <!-- ahoge -->
+  <g class="nx-ahoge"><path d="M101 31 C96 14 108 5 115 11 C107 10.5 103 17 105.5 31 Z" fill="url(#nbh-hair)"/></g>
+  <!-- headset -->
+  <path d="M45 110 C40 40 160 40 155 110" stroke="#1a1330" stroke-width="6.5" fill="none" stroke-linecap="round"/>
+  <path d="M45 110 C40 40 160 40 155 110" stroke="#e879f9" stroke-width="1.5" fill="none" opacity=".85"/>
+  <rect x="34" y="94" width="20" height="33" rx="10" fill="#1a1330" stroke="#c084fc" stroke-width="1.6"/>
+  <rect x="146" y="94" width="20" height="33" rx="10" fill="#1a1330" stroke="#c084fc" stroke-width="1.6"/>
+  <rect class="nx-led" x="39.5" y="101" width="9" height="19" rx="4.5" fill="none" stroke="#e879f9" stroke-width="1.5"/>
+  <rect class="nx-led" x="151.5" y="101" width="9" height="19" rx="4.5" fill="none" stroke="#e879f9" stroke-width="1.5"/>
+  <path d="M42 124 C44 146 60 155 80 151.5" stroke="#1a1330" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+  <ellipse cx="82.5" cy="151.4" rx="4.8" ry="3.1" fill="#e879f9"/>
+  <!-- Guayaquil ribbon -->
+  
+  <g transform="rotate(-18 62 50)">
+    <path d="M62 50 L53 72 L58.5 67.5 L61 74 Z" fill="#5bc0eb"/>
+    <path d="M62 50 L71 70 L66.4 66.6 L64.6 73 Z" fill="#5bc0eb"/>
+    <path d="M62 50 C50 36 37 42 41 55 C44 63 54 59 62 50 Z" fill="url(#nbh-flag)" stroke="#5bc0eb" stroke-width="1" stroke-linejoin="round"/>
+    <path d="M62 50 C71 34 85 39 81 51 C78 60 68 57 62 50 Z" fill="url(#nbh-flag)" stroke="#5bc0eb" stroke-width="1" stroke-linejoin="round"/>
+    <circle cx="62" cy="50" r="4.4" fill="#5bc0eb" stroke="#ffffff" stroke-width="1.2"/>
+    <polygon points="62.00,47.70 62.69,49.35 64.47,49.50 63.11,50.66 63.53,52.40 62.00,51.47 60.47,52.40 60.89,50.66 59.53,49.50 61.31,49.35" fill="#ffffff"/>
+  </g></g></g>
+  <circle cx="100" cy="100" r="95" fill="none" stroke="rgba(255,255,255,.45)" stroke-width="4"/>
+</svg><b>nexo<span>data</span></b></header>
+<section class="hero"><div>
+<div class="kick">/// Productos Micro-SaaS · Hecho en Guayaquil</div>
+<h1>Software listo para usar. <em>Por suscripción, sin instalar nada.</em></h1>
+<p class="lead">Automatizaciones que más piden las empresas ecuatorianas, convertidas en productos pequeños, enfocados y seguros. Cada uno nace de un demo que ya funciona.</p>
+</div><div class="nexi"><svg xmlns="http://www.w3.org/2000/svg" width="320" height="384" viewBox="0 0 200 240" fill="none" role="img" aria-label="Nexi, la asistente de Nexo Data">
+  <defs>
+  <linearGradient id="nxs-hair" x1="100" y1="20" x2="100" y2="210" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#a66af5"/><stop offset=".45" stop-color="#7c3aed"/><stop offset="1" stop-color="#4c1d95"/>
+  </linearGradient>
+  <linearGradient id="nxs-back" x1="100" y1="20" x2="100" y2="230" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#5b21b6"/><stop offset="1" stop-color="#3b0f72"/>
+  </linearGradient>
+  <linearGradient id="nxs-iris" x1="0" y1="-11" x2="0" y2="13" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#2e1065"/><stop offset=".42" stop-color="#7c3aed"/><stop offset=".8" stop-color="#d946ef"/><stop offset="1" stop-color="#f5d0fe"/>
+  </linearGradient>
+  <linearGradient id="nxs-jacket" x1="100" y1="180" x2="100" y2="240" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#3b0764"/><stop offset="1" stop-color="#16052b"/>
+  </linearGradient>
+  <pattern id="nxs-flag" width="8" height="10" patternUnits="userSpaceOnUse">
+    <rect width="8" height="2" y="0" fill="#5bc0eb"/><rect width="8" height="2" y="2" fill="#ffffff"/>
+    <rect width="8" height="2" y="4" fill="#5bc0eb"/><rect width="8" height="2" y="6" fill="#ffffff"/>
+    <rect width="8" height="2" y="8" fill="#5bc0eb"/>
+  </pattern>
+  <clipPath id="nxs-face"><path d="M61 96 C61 72 78 56 100 56 C122 56 139 72 139 96 C139 118 133 134 121 147 C112 156 105 160 100 160 C95 160 88 156 79 147 C67 134 61 118 61 96 Z"/></clipPath>
+  <clipPath id="nxs-eye"><path d="M-11 -2 C-10 -11 9 -13 12 -4 C13 6 8 13 0 13 C-8 13 -12 6 -11 -2 Z"/></clipPath></defs><style>
+    .nx-blink{transform-box:fill-box;transform-origin:center;animation:nxBlink 5.2s infinite}
+    .nx-led{animation:nxLed 2.4s ease-in-out infinite}
+    .nx-swayL{transform-box:fill-box;transform-origin:50% 0;animation:nxSway 5s ease-in-out infinite}
+    .nx-swayR{transform-box:fill-box;transform-origin:50% 0;animation:nxSway 5s ease-in-out -2.5s infinite}
+    .nx-ahoge{transform-box:fill-box;transform-origin:30% 100%;animation:nxAhoge 3.4s ease-in-out infinite}
+    @keyframes nxBlink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
+    @keyframes nxLed{0%,100%{opacity:.95}50%{opacity:.35}}
+    @keyframes nxSway{0%,100%{transform:rotate(0)}50%{transform:rotate(1.6deg)}}
+    @keyframes nxAhoge{0%,100%{transform:rotate(0)}50%{transform:rotate(-7deg)}}
+  </style>
+  <!-- back hair -->
+  <path d="M100 22 C56 22 32 52 33 96 C34 134 30 176 20 220 C38 230 56 222 62 206 L138 206 C144 222 162 230 180 220 C170 176 166 134 167 96 C168 52 144 22 100 22 Z" fill="url(#nxs-back)"/>
+  <!-- neck -->
+  <path d="M88 144 L87 180 Q100 188 113 180 L112 144 Z" fill="#ffe9df"/>
+  <path d="M86 148 Q100 172 114 148 L113 164 Q100 178 87 164 Z" fill="#f5c6b4"/>
+  <!-- jacket -->
+  <path d="M26 240 C28 206 52 188 84 180 Q100 193 116 180 C148 188 172 206 174 240 Z" fill="url(#nxs-jacket)"/>
+  <path d="M40 216 Q56 197 80 188" stroke="#7c3aed" stroke-width="2.2" fill="none" opacity=".55" stroke-linecap="round"/>
+  <path d="M160 216 Q144 197 120 188" stroke="#7c3aed" stroke-width="2.2" fill="none" opacity=".55" stroke-linecap="round"/>
+  <path d="M88 178 L100 197 L112 178 Q100 187 88 178 Z" fill="#f3e8ff"/>
+  <path d="M86 175 L69 186 L82 208 L100 197 Z" fill="#6b21a8"/>
+  <path d="M114 175 L131 186 L118 208 L100 197 Z" fill="#6b21a8"/>
+  <path d="M69 186 L82 208 M131 186 L118 208" stroke="#e879f9" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M100 197 L100 240" stroke="#c084fc" stroke-width="1.2" opacity=".6"/>
+  <g transform="translate(138 220)">
+    <path d="M0 -9 L7.8 -4.5 L7.8 4.5 L0 9 L-7.8 4.5 L-7.8 -4.5 Z" fill="none" stroke="#e879f9" stroke-width="1.6"/>
+    <text x="0" y="3.6" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-weight="700" font-size="10" fill="#ffffff">N</text>
+  </g>
+  <!-- face -->
+  <path d="M61 96 C61 72 78 56 100 56 C122 56 139 72 139 96 C139 118 133 134 121 147 C112 156 105 160 100 160 C95 160 88 156 79 147 C67 134 61 118 61 96 Z" fill="#ffe9df"/>
+  <path d="M61 90 C70 104 86 98 100 106 C114 98 130 104 139 90 L139 84 L61 84 Z" fill="#f5c6b4" opacity=".5"/>
+  <path d="M62 104 C63 126 74 144 92 157 C80 146 70 128 66 106 Z" fill="#f5c6b4" opacity=".55"/>
+  <!-- blush -->
+  <ellipse cx="75" cy="131" rx="8.5" ry="3.8" fill="#fb7185" opacity=".26"/>
+  <ellipse cx="125" cy="131" rx="8.5" ry="3.8" fill="#fb7185" opacity=".26"/>
+  <path d="M70.5 128.4 L69 132 M74.5 128.4 L73 132 M78.5 128.4 L77 132 M121.5 128.4 L120 132 M125.5 128.4 L124 132 M129.5 128.4 L128 132" stroke="#f472b6" stroke-width=".8" stroke-linecap="round" opacity=".55"/>
+  <!-- eyes -->
+  
+  <g transform="translate(79 112) scale(-1 1)">
+    <g class="nx-blink">
+      <path d="M-11 -2 C-10 -11 9 -13 12 -4 C13 6 8 13 0 13 C-8 13 -12 6 -11 -2 Z" fill="#ffffff"/>
+      <g clip-path="url(#nxs-eye)">
+        <ellipse cx=".5" cy="1.5" rx="8.6" ry="11" fill="url(#nxs-iris)"/>
+        <ellipse cx=".5" cy="1.5" rx="6.3" ry="8.4" fill="none" stroke="#c4b5fd" stroke-width=".8" opacity=".55"/>
+        <ellipse cx=".5" cy="2.6" rx="3.5" ry="5.2" fill="#22103d"/>
+        <path d="M-13 -15 L14 -15 L14 -3 C7 -7 -6 -7 -13 -2 Z" fill="#22103d" opacity=".32"/>
+        <path d="M-5 9.6 Q.5 12.6 6 8.6" stroke="#fdf4ff" stroke-width="1.1" fill="none" stroke-linecap="round" opacity=".85"/>
+      </g>
+      <ellipse cx="-3.3" cy="-3.4" rx="3" ry="3.9" fill="#ffffff"/>
+      <circle cx="4.6" cy="6.3" r="1.5" fill="#ffffff"/>
+      <path d="M-12.5 0 C-11.5 -12.5 7 -16 13 -6.2 L16.5 -9.8 L14.2 -3.6 C8 -12.6 -9 -11.2 -11 1 Z" fill="#22103d"/>
+      <path d="M-12.4 .2 L-14 2.2" stroke="#22103d" stroke-width="1" stroke-linecap="round"/>
+      <path d="M-6.5 12.7 Q2 14.6 10.3 8.6" stroke="#22103d" stroke-width=".9" fill="none" stroke-linecap="round" opacity=".5"/>
+      <path d="M-9 -14 Q3 -18.6 13 -10.4" stroke="#e3a08a" stroke-width=".9" fill="none" stroke-linecap="round" opacity=".8"/>
+    </g>
+  </g>
+  
+  <g transform="translate(121 112) scale(1 1)">
+    <g class="nx-blink">
+      <path d="M-11 -2 C-10 -11 9 -13 12 -4 C13 6 8 13 0 13 C-8 13 -12 6 -11 -2 Z" fill="#ffffff"/>
+      <g clip-path="url(#nxs-eye)">
+        <ellipse cx=".5" cy="1.5" rx="8.6" ry="11" fill="url(#nxs-iris)"/>
+        <ellipse cx=".5" cy="1.5" rx="6.3" ry="8.4" fill="none" stroke="#c4b5fd" stroke-width=".8" opacity=".55"/>
+        <ellipse cx=".5" cy="2.6" rx="3.5" ry="5.2" fill="#22103d"/>
+        <path d="M-13 -15 L14 -15 L14 -3 C7 -7 -6 -7 -13 -2 Z" fill="#22103d" opacity=".32"/>
+        <path d="M-5 9.6 Q.5 12.6 6 8.6" stroke="#fdf4ff" stroke-width="1.1" fill="none" stroke-linecap="round" opacity=".85"/>
+      </g>
+      <ellipse cx="-3.3" cy="-3.4" rx="3" ry="3.9" fill="#ffffff"/>
+      <circle cx="4.6" cy="6.3" r="1.5" fill="#ffffff"/>
+      <path d="M-12.5 0 C-11.5 -12.5 7 -16 13 -6.2 L16.5 -9.8 L14.2 -3.6 C8 -12.6 -9 -11.2 -11 1 Z" fill="#22103d"/>
+      <path d="M-12.4 .2 L-14 2.2" stroke="#22103d" stroke-width="1" stroke-linecap="round"/>
+      <path d="M-6.5 12.7 Q2 14.6 10.3 8.6" stroke="#22103d" stroke-width=".9" fill="none" stroke-linecap="round" opacity=".5"/>
+      <path d="M-9 -14 Q3 -18.6 13 -10.4" stroke="#e3a08a" stroke-width=".9" fill="none" stroke-linecap="round" opacity=".8"/>
+    </g>
+  </g>
+  <!-- nose + mouth -->
+  <path d="M100.6 126.6 Q99 130.4 101 130.9" stroke="#e3a08a" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+  <path d="M93.5 140 Q100 147.6 106.5 140 Q100 142.3 93.5 140 Z" fill="#c0265e"/>
+  <path d="M97 143.5 Q100 146.1 103 143.5 Q100 144.5 97 143.5 Z" fill="#fb7185"/>
+  <!-- side locks (front) -->
+  <g class="nx-swayL"><path d="M64 84 C54 110 56 146 48 196 C55 190 59 182 61 172 C63 190 59 205 54 216 C65 205 69 187 69 166 C69 136 66 112 72 96 Z" fill="url(#nxs-hair)"/>
+  <path d="M66 100 C62 130 62 160 57 192" stroke="#3b0f72" stroke-width=".9" fill="none" opacity=".45"/></g>
+  <g class="nx-swayR"><g transform="translate(200 0) scale(-1 1)"><path d="M64 84 C54 110 56 146 48 196 C55 190 59 182 61 172 C63 190 59 205 54 216 C65 205 69 187 69 166 C69 136 66 112 72 96 Z" fill="url(#nxs-hair)"/>
+  <path d="M66 100 C62 130 62 160 57 192" stroke="#3b0f72" stroke-width=".9" fill="none" opacity=".45"/></g></g>
+  <!-- bangs -->
+  <g clip-path="url(#nxs-face)"><path d="M56 100 C50 56 74 28 100 28 C126 28 150 56 144 100 C143 93 140 91 138 84 C137 92 134 93 131 99 C130 92 127 89 125 82 C124 90 119 92 116 98 C115 91 112 86 110 79 C109 87 104 95 101 101 C100 94 97 86 95 79 C94 87 89 91 86 97 C85 90 83 89 81 82 C80 90 75 93 72 99 C71 92 68 93 66 86 C65 94 59 94 56 100 Z" transform="translate(1.5 4)" fill="#f5c6b4" opacity=".85"/></g>
+  <path d="M56 100 C50 56 74 28 100 28 C126 28 150 56 144 100 C143 93 140 91 138 84 C137 92 134 93 131 99 C130 92 127 89 125 82 C124 90 119 92 116 98 C115 91 112 86 110 79 C109 87 104 95 101 101 C100 94 97 86 95 79 C94 87 89 91 86 97 C85 90 83 89 81 82 C80 90 75 93 72 99 C71 92 68 93 66 86 C65 94 59 94 56 100 Z" fill="url(#nxs-hair)"/>
+  <path d="M97.6 66 Q95.6 94 98.6 111 Q101.4 94 102.2 66 Z" fill="url(#nxs-hair)"/>
+  <path d="M100 32 Q92 64 86 96 M100 32 Q110 64 116 97 M88 37 Q76 66 72 98 M112 37 Q126 64 131 98 M98 34 Q99 70 101 100" stroke="#3b0f72" stroke-width=".9" fill="none" opacity=".45"/>
+  <path d="M68 57 Q74 48 85 44 M93 40.6 Q100 39 107 40.6 M115 44 Q126 48 132 57" stroke="#e9d5ff" stroke-width="3.4" fill="none" stroke-linecap="round" opacity=".8"/>
+  <circle cx="86" cy="45.6" r="1.2" fill="#ffffff" opacity=".9"/>
+  <!-- brows (over bangs, anime style) -->
+  <path d="M67 93 Q77 88.4 88.5 90.8 M111.5 90.8 Q123 88.4 133 93" stroke="#4c1d95" stroke-width="1.5" fill="none" stroke-linecap="round" opacity=".55"/>
+  <!-- ahoge -->
+  <g class="nx-ahoge"><path d="M101 31 C96 14 108 5 115 11 C107 10.5 103 17 105.5 31 Z" fill="url(#nxs-hair)"/></g>
+  <!-- headset -->
+  <path d="M45 110 C40 40 160 40 155 110" stroke="#1a1330" stroke-width="6.5" fill="none" stroke-linecap="round"/>
+  <path d="M45 110 C40 40 160 40 155 110" stroke="#e879f9" stroke-width="1.5" fill="none" opacity=".85"/>
+  <rect x="34" y="94" width="20" height="33" rx="10" fill="#1a1330" stroke="#c084fc" stroke-width="1.6"/>
+  <rect x="146" y="94" width="20" height="33" rx="10" fill="#1a1330" stroke="#c084fc" stroke-width="1.6"/>
+  <rect class="nx-led" x="39.5" y="101" width="9" height="19" rx="4.5" fill="none" stroke="#e879f9" stroke-width="1.5"/>
+  <rect class="nx-led" x="151.5" y="101" width="9" height="19" rx="4.5" fill="none" stroke="#e879f9" stroke-width="1.5"/>
+  <path d="M42 124 C44 146 60 155 80 151.5" stroke="#1a1330" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+  <ellipse cx="82.5" cy="151.4" rx="4.8" ry="3.1" fill="#e879f9"/>
+  <!-- Guayaquil ribbon -->
+  
+  <g transform="rotate(-18 62 50)">
+    <path d="M62 50 L53 72 L58.5 67.5 L61 74 Z" fill="#5bc0eb"/>
+    <path d="M62 50 L71 70 L66.4 66.6 L64.6 73 Z" fill="#5bc0eb"/>
+    <path d="M62 50 C50 36 37 42 41 55 C44 63 54 59 62 50 Z" fill="url(#nxs-flag)" stroke="#5bc0eb" stroke-width="1" stroke-linejoin="round"/>
+    <path d="M62 50 C71 34 85 39 81 51 C78 60 68 57 62 50 Z" fill="url(#nxs-flag)" stroke="#5bc0eb" stroke-width="1" stroke-linejoin="round"/>
+    <circle cx="62" cy="50" r="4.4" fill="#5bc0eb" stroke="#ffffff" stroke-width="1.2"/>
+    <polygon points="62.00,47.70 62.69,49.35 64.47,49.50 63.11,50.66 63.53,52.40 62.00,51.47 60.47,52.40 60.89,50.66 59.53,49.50 61.31,49.35" fill="#ffffff"/>
+  </g>
+</svg></div></section>
+<section class="modes">
+<div class="mode p"><h2>Opción 1 · Micro-SaaS Nexo</h2><ul><li>Suscripción mensual por empresa</li><li>Activación rápida, sin servidores propios</li><li>Mejoras y soporte incluidos</li></ul></div>
+<div class="mode"><h2>Opción 2 · Proyecto a medida</h2><ul><li>Integración con su CRM, ERP y bancos</li><li>Mini ERP o herramienta interna</li><li>El código y los datos son suyos</li></ul></div>
+</section>
+<section class="grid">
+  <article class="card">
+    <div class="top"><span class="area">Finanzas</span><span class="st ok">Demo funcional</span></div>
+    <h3>Nexo Concilia</h3><p class="tag">Conciliación bancaria automática</p><p>Banco vs. libro mayor: referencia, monto y fecha. Diferencias y partidas en tránsito en segundos.</p>
+    <div class="foot"><code>demo4 + starter API</code><a href="http://100.101.185.36:8504" target="_blank" rel="noopener">Abrir demo →</a></div>
+  </article>
+  <article class="card">
+    <div class="top"><span class="area">Finanzas</span><span class="st ok">Demo funcional</span></div>
+    <h3>Nexo Cobra</h3><p class="tag">Cartera y cobranza en piloto automático</p><p>Antigüedad de saldos, estados de cuenta masivos y recordatorios por días de mora.</p>
+    <div class="foot"><code>demo12 + demo7</code><a href="http://100.101.185.36:8502" target="_blank" rel="noopener">Abrir demo →</a></div>
+  </article>
+  <article class="card">
+    <div class="top"><span class="area">Tributario</span><span class="st wip">En desarrollo</span></div>
+    <h3>Nexo SRI</h3><p class="tag">ATS y anexos sin dolor</p><p>Validación de RUC, XML del ATS y cruce de facturas vs. retenciones.</p>
+    <div class="foot"><code>demo6 + demo1</code><span class="muted">Demo local</span></div>
+  </article>
+  <article class="card">
+    <div class="top"><span class="area">Finanzas</span><span class="st ok">Demo funcional</span></div>
+    <h3>Nexo Alertas</h3><p class="tag">Nada vuelve a vencerse</p><p>Contratos, pólizas, garantías y permisos con semáforo y alertas por correo.</p>
+    <div class="foot"><code>demo8</code><a href="http://100.101.185.36:8508" target="_blank" rel="noopener">Abrir demo →</a></div>
+  </article>
+  <article class="card">
+    <div class="top"><span class="area">Comercial</span><span class="st ok">Demo funcional</span></div>
+    <h3>Nexo Cotiza</h3><p class="tag">Cotizaciones con IA en minutos</p><p>PDF profesional con su marca y resumen comercial redactado por IA.</p>
+    <div class="foot"><code>demo10</code><a href="http://100.101.185.36:8505" target="_blank" rel="noopener">Abrir demo →</a></div>
+  </article>
+  <article class="card">
+    <div class="top"><span class="area">Comercial</span><span class="st ok">Demo funcional</span></div>
+    <h3>Nexo Precios</h3><p class="tag">Vigile a su competencia</p><p>Extracción y comparación de precios con alertas por diferencias.</p>
+    <div class="foot"><code>demo13</code><a href="http://100.101.185.36:8503" target="_blank" rel="noopener">Abrir demo →</a></div>
+  </article>
+  <article class="card">
+    <div class="top"><span class="area">Datos e IA</span><span class="st ok">Demo funcional</span></div>
+    <h3>Nexo Asistente</h3><p class="tag">La IA que conoce su empresa</p><p>Chat sobre manuales y políticas internas, citando la fuente.</p>
+    <div class="foot"><code>demo15</code><a href="http://100.101.185.36:8506" target="_blank" rel="noopener">Abrir demo →</a></div>
+  </article>
+  <article class="card">
+    <div class="top"><span class="area">Datos e IA</span><span class="st ok">Demo funcional</span></div>
+    <h3>Nexo Insights</h3><p class="tag">Inteligencia financiera sectorial</p><p>ETL de estados financieros de Supercias: compárese con su sector.</p>
+    <div class="foot"><code>Demo11</code><span class="muted">Demo local</span></div>
+  </article>
+  <article class="card">
+    <div class="top"><span class="area">Talento</span><span class="st wip">En desarrollo</span></div>
+    <h3>Nexo Talento</h3><p class="tag">RRHH y nómina a la ecuatoriana</p><p>Asistencia con geolocalización y evaluación de desempeño 360°.</p>
+    <div class="foot"><code>demo9 + demo14</code><a href="http://100.101.185.36:3000" target="_blank" rel="noopener">Abrir demo →</a></div>
+  </article></section>
+<footer><span>Nexo Data · IA · Datos · Seguridad</span><span>Demos en red privada Tailscale · contacto@nexodata.ec</span></footer>
+</div></body></html>

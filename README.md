@@ -1,5 +1,7 @@
 # NEXO DATA CONSULTING - Catálogo de Demos
 
+> 🚀 **Nuevo:** catálogo de productos micro-SaaS, guía para llevar cada demo a producto y starter API → [`microsaas/`](microsaas/README.md)
+
 Catálogo de demos técnicas y productos automatizados de Nexo Data Consulting para el mercado de Guayaquil, Ecuador (2026).
 
 > **📅 Última actualización:** 15 de Mayo de 2026 — Auditoría completa Hermes AI
